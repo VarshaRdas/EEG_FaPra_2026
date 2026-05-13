@@ -1199,10 +1199,10 @@ def run_speller_paradigm(
             break
 
     # Wait to stop
-    logger.info("Waiting for button press to stop")
-    speller.set_text_field(name="messages", text="Press button to stop.")
-    event.waitKeys(keyList=cfg["speller"]["controls"]["continue"])
-    speller.set_text_field(name="messages", text="")
+    #logger.info("Waiting for button press to stop")
+    #speller.set_text_field(name="messages", text="Press button to stop.")
+    #event.waitKeys(keyList=cfg["speller"]["controls"]["continue"])
+    #speller.set_text_field(name="messages", text="")
 
     # Stop run
     logger.info("Stopping")
