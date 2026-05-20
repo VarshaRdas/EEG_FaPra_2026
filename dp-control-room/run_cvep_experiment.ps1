@@ -1,1 +1,3 @@
-python -m control_room.main --setup_cfg_path="C:\Users\saman\Desktop\EEG_Lab_5\cvep_speller_env\dp-control-room\configs\cvep_speller.toml"
+#python -m control_room.main --setup_cfg_path="C:\Users\saman\Desktop\EEG_Lab_5\cvep_speller_env\dp-control-room\configs\cvep_speller.toml"
+#python -m control_room.main --setup_cfg_path="C:\Users\varsh\Desktop\Varsha\Lab_EEG\2025_FaPra_cVEP\dp-cvep-speller\configs\speller.toml"
+python -m control_room.main --setup_cfg_path="C:\Users\varsh\Desktop\Varsha\Lab_EEG\2025_FaPra_cVEP\dp-control-room\configs\cvep_speller.toml"

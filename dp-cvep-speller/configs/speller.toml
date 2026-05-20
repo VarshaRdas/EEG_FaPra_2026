@@ -11,7 +11,8 @@ key_shift = "shift"
 key_text2speech = "speaker"
 
 [decoder]
-decoder_subset_layout_file = "C:\\Users\\saman\\Desktop\\EEG_Lab_5\\cvep_speller_env\\data\\decoder_subset_layout.json"
+decoder_subset_layout_file = "C:\\Users\\varsh\\Desktop\\Varsha\\Lab_EEG\\2025_FaPra_cVEP\\data\\decoder_subset_layout.json"
+
 
 [streams]
 marker_stream_name = "cvep-speller-stream"
@@ -19,15 +20,15 @@ decoder_stream_name = "cvep-decoder-stream"
 
 [training]
 codes_file = "mgold_61_6521.npz"
-n_trials = 10
+n_trials = 20
 
 [online]
 codes_file = "mgold_61_6521.npz"
-n_trials = 999
+n_trials = 10
 
 [speller.screen]
-id = 1
-resolution = [ 1920, 1080,]
+id = 0
+resolution = [ 1280, 720,]
 width_cm = 53.0
 distance_cm = 60.0
 background_color = [ 0, 0, 0,]
@@ -39,6 +40,7 @@ cue_s = 0.7
 trial_s = 4.2
 feedback_s = 0.7
 iti_s = 0.3
+stop_s = 5.0
 
 [speller.stt]
 enabled = false
@@ -47,13 +49,13 @@ height_dva = 2.2
 colors = [ "black", "white",]
 
 [speller.keys]
-shift_enabled = true
+shift_enabled = false
 width_dva = 3.0
 height_dva = 3.0
 space_dva = 0.5
 colors = [ "black", "white", "green", "blue",]
-keys_upper = [ ["W"], [ "A", "S", "D"],]
-keys_lower = [ ["w"], [ "a", "s", "d",],]
+keys_upper = [ [ "1", "2" ], [ "3", "4" ] ]
+keys_lower = [ [ "1", "2" ], [ "3", "4" ] ]
 
 [speller.text_fields]
 height_dva = 2.3
@@ -74,13 +76,13 @@ iti_start = "start_iti"
 iti_stop = "stop_iti"
 
 [speller.text2speech]
-enabled = true
+enabled = false
 rate = 225
 volume = 1.0
 voice_idx = 0
 
 [speller.autocomplete]
-enabled = true
+enabled = false
 mode = "offline"
 
 [speller.autocomplete.online]
@@ -90,8 +92,3 @@ api_key = ""
 instructions = "<OBJECTIVE_AND_PERSONA>\nYou are an autocorrect and autocomplete assistant. Your task is to correct the given sentence then complete the last word or phrase. If the given sentence is random symbols, respond with the exact given sentence. \n</OBJECTIVE_AND_PERSONA>\n\n<INSTRUCTIONS>\nTo complete the task, you need to follow these steps:\n1. Understand the current word or word fragment.\n2. Understand the context of the sentence.\n3. Correct any grammatical or spelling errors.\n4. Finish the last word or phrase naturally.\n</INSTRUCTIONS>\n\n<CONSTRAINTS>\nDos and don'ts for the following aspects\n1. Do try to complete the last word or phrase.\n2. Do fix any mistakes or errors you notice.\n3. Don't use special characters. \n</CONSTRAINTS>"
 temperature = 1.0
 output_length = 20
-
-[speller.keyboard_output]
-enabled = true
-mirror_text_field = true
-ctrl_a_clears = true

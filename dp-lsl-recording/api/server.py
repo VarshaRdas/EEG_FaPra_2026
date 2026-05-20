@@ -1,5 +1,9 @@
 from dareplane_utils.default_server.server import DefaultServer
 from fire import Fire
+import sys
+import os
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from lsl_recorder.main import init_lsl_recorder_com
 from lsl_recorder.utils.logging import logger
